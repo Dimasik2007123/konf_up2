@@ -1,0 +1,292 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1465pt" height="1143pt" viewBox="0.00 0.00 1464.92 1142.51">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 1138.51)">
+<title>AIWorkflow</title>
+<g id="clust1" class="cluster">
+<title>cluster_brain</title>
+<path fill="#ffe5e5" stroke="#ff6b6b" stroke-width="3" stroke-dasharray="5,2" d="M495,-770.98C495,-770.98 1073,-770.98 1073,-770.98 1079,-770.98 1085,-776.98 1085,-782.98 1085,-782.98 1085,-1020.18 1085,-1020.18 1085,-1026.18 1079,-1032.18 1073,-1032.18 1073,-1032.18 495,-1032.18 495,-1032.18 489,-1032.18 483,-1026.18 483,-1020.18 483,-1020.18 483,-782.98 483,-782.98 483,-776.98 489,-770.98 495,-770.98"/>
+<text text-anchor="middle" x="784" y="-1015.58" font-family="Times,serif" font-size="14.00" fill="#ff6b6b">Main info</text>
+</g>
+<g id="clust2" class="cluster">
+<title>cluster_tools</title>
+<path fill="#e8f8f7" stroke="#4ecdc4" stroke-width="9" d="M20,-302.99C20,-302.99 726,-302.99 726,-302.99 732,-302.99 738,-308.99 738,-314.99 738,-314.99 738,-725.78 738,-725.78 738,-731.78 732,-737.78 726,-737.78 726,-737.78 20,-737.78 20,-737.78 14,-737.78 8,-731.78 8,-725.78 8,-725.78 8,-314.99 8,-314.99 8,-308.99 14,-302.99 20,-302.99"/>
+<text text-anchor="middle" x="373" y="-721.18" font-family="Times,serif" font-size="14.00" fill="#4ecdc4">🌐 Modules</text>
+</g>
+<!-- ai_think -->
+<g id="node1" class="node">
+<title>ai_think</title>
+<ellipse fill="#ffb3ba" stroke="#ff6b6b" stroke-width="2" cx="820" cy="-981.38" rx="124.53" ry="18"/>
+<text text-anchor="middle" x="820" y="-977.78" font-family="Comic Sans MS" font-size="12.00">🧠 Home-page: https://matplotlib.org</text>
+</g>
+<!-- ai_generate -->
+<g id="node2" class="node">
+<title>ai_generate</title>
+<path fill="#ffb3ba" stroke="#ff6b6b" stroke-width="2" d="M463.12,-926.38C463.12,-926.38 262.88,-926.38 262.88,-926.38 256.88,-926.38 250.88,-920.38 250.88,-914.38 250.88,-914.38 250.88,-901.58 250.88,-901.58 250.88,-895.58 256.88,-889.58 262.88,-889.58 262.88,-889.58 463.12,-889.58 463.12,-889.58 469.12,-889.58 475.12,-895.58 475.12,-901.58 475.12,-901.58 475.12,-914.38 475.12,-914.38 475.12,-920.38 469.12,-926.38 463.12,-926.38"/>
+<text text-anchor="middle" x="363" y="-911.58" font-family="Comic Sans MS" font-size="12.00">⚡ Author-email</text>
+<text text-anchor="middle" x="363" y="-897.18" font-family="Comic Sans MS" font-size="12.00"> Unknown &lt;matplotlib-users@python.org&gt;</text>
+</g>
+<!-- ai_think&#45;&gt;ai_generate -->
+<g id="edge1" class="edge">
+<title>ai_think-&gt;ai_generate</title>
+<path fill="none" stroke="black" d="M736.18,-967.29C666.41,-956.39 566.07,-940.71 487,-928.36"/>
+<polygon fill="black" stroke="black" points="487.91,-924.96 477.48,-926.87 486.82,-931.87 487.91,-924.96"/>
+</g>
+<!-- ai_optimize -->
+<g id="node3" class="node">
+<title>ai_optimize</title>
+<path fill="#ffb3ba" stroke="#ff6b6b" stroke-width="2" d="M772.09,-851.09C772.09,-851.09 502.66,-817.28 502.66,-817.28 496.71,-816.53 496.71,-815.04 502.66,-814.29 502.66,-814.29 772.09,-780.48 772.09,-780.48 778.05,-779.73 789.95,-779.73 795.91,-780.48 795.91,-780.48 1065.34,-814.29 1065.34,-814.29 1071.29,-815.04 1071.29,-816.53 1065.34,-817.28 1065.34,-817.28 795.91,-851.09 795.91,-851.09 789.95,-851.84 778.05,-851.84 772.09,-851.09"/>
+<text text-anchor="middle" x="784" y="-819.38" font-family="Comic Sans MS" font-size="12.00">🔧 License</text>
+<text text-anchor="middle" x="784" y="-804.98" font-family="Comic Sans MS" font-size="12.00"> License agreement for matplotlib versions 1.3.0 and later</text>
+</g>
+<!-- ai_generate&#45;&gt;ai_optimize -->
+<g id="edge2" class="edge">
+<title>ai_generate-&gt;ai_optimize</title>
+<path fill="none" stroke="black" d="M448.7,-888.62C511,-875.27 596.13,-857.04 665.02,-842.28"/>
+<polygon fill="black" stroke="black" points="665.41,-845.77 674.45,-840.26 663.94,-838.93 665.41,-845.77"/>
+</g>
+<!-- preview -->
+<g id="node4" class="node">
+<title>preview</title>
+<polygon fill="#b3e5e0" stroke="#4ecdc4" stroke-width="2" points="836.16,-730.98 757.84,-730.98 757.84,-734.98 745.84,-734.98 745.84,-694.98 836.16,-694.98 836.16,-730.98"/>
+<polyline fill="none" stroke="#4ecdc4" stroke-width="2" points="745.84,-730.98 757.84,-730.98"/>
+<text text-anchor="middle" x="791" y="-709.38" font-family="Comic Sans MS" font-size="12.00">Version: 3.10.7</text>
+</g>
+<!-- ai_optimize&#45;&gt;preview -->
+<g id="edge13" class="edge">
+<title>ai_optimize-&gt;preview</title>
+<path fill="none" stroke="#4ecdc4" stroke-width="2" d="M786.53,-778.39C787.29,-767.41 788.12,-755.47 788.85,-744.89"/>
+<polygon fill="#4ecdc4" stroke="#4ecdc4" stroke-width="2" points="792.34,-745.19 789.54,-734.97 785.36,-744.7 792.34,-745.19"/>
+<text text-anchor="middle" x="820.88" y="-751.98" font-family="Comic Sans MS" font-size="10.00">Generated Code</text>
+</g>
+<!-- contourpy -->
+<g id="node5" class="node">
+<title>contourpy</title>
+<polygon fill="#b3e5e0" stroke="#4ecdc4" stroke-width="2" points="658.33,-346.99 655.33,-350.99 634.33,-350.99 631.33,-346.99 593.67,-346.99 593.67,-310.99 658.33,-310.99 658.33,-346.99"/>
+<text text-anchor="middle" x="626" y="-325.39" font-family="Comic Sans MS" font-size="12.00">contourpy</text>
+</g>
+<!-- preview&#45;&gt;contourpy -->
+<g id="edge3" class="edge">
+<title>preview-&gt;contourpy</title>
+<path fill="none" stroke="black" d="M745.07,-697.34C714.05,-686.49 676.99,-671.33 667,-657.98 599.01,-567.08 611.61,-420.83 620.85,-359.04"/>
+<polygon fill="black" stroke="black" points="624.28,-359.77 622.39,-349.34 617.37,-358.67 624.28,-359.77"/>
+</g>
+<!-- cycler -->
+<g id="node6" class="node">
+<title>cycler</title>
+<polygon fill="#b3e5e0" stroke="#4ecdc4" stroke-width="2" points="724,-346.99 676,-346.99 676,-310.99 730,-310.99 730,-340.99 724,-346.99"/>
+<polyline fill="none" stroke="#4ecdc4" stroke-width="2" points="724,-346.99 724,-340.99"/>
+<polyline fill="none" stroke="#4ecdc4" stroke-width="2" points="730,-340.99 724,-340.99"/>
+<text text-anchor="middle" x="703" y="-325.39" font-family="Comic Sans MS" font-size="12.00">cycler</text>
+</g>
+<!-- preview&#45;&gt;cycler -->
+<g id="edge4" class="edge">
+<title>preview-&gt;cycler</title>
+<path fill="none" stroke="black" d="M776.65,-694.03C769.35,-683.99 760.98,-670.91 756,-657.98 715.55,-552.96 705.97,-417.49 703.7,-359"/>
+<polygon fill="black" stroke="black" points="707.21,-359.11 703.37,-349.24 700.21,-359.35 707.21,-359.11"/>
+</g>
+<!-- fonttools -->
+<g id="node7" class="node">
+<title>fonttools</title>
+<polygon fill="#b3e5e0" stroke="#4ecdc4" stroke-width="2" points="74.33,-346.99 15.67,-346.99 15.67,-342.99 11.67,-342.99 11.67,-338.99 15.67,-338.99 15.67,-318.99 11.67,-318.99 11.67,-314.99 15.67,-314.99 15.67,-310.99 74.33,-310.99 74.33,-346.99"/>
+<polyline fill="none" stroke="#4ecdc4" stroke-width="2" points="15.67,-342.99 19.67,-342.99 19.67,-338.99 15.67,-338.99"/>
+<polyline fill="none" stroke="#4ecdc4" stroke-width="2" points="15.67,-318.99 19.67,-318.99 19.67,-314.99 15.67,-314.99"/>
+<text text-anchor="middle" x="45" y="-325.39" font-family="Comic Sans MS" font-size="12.00">fonttools</text>
+</g>
+<!-- preview&#45;&gt;fonttools -->
+<g id="edge5" class="edge">
+<title>preview-&gt;fonttools</title>
+<path fill="none" stroke="black" d="M745.16,-699.75C736.52,-697.85 727.53,-696.13 719,-694.98 648.96,-685.54 133.51,-708.42 84,-657.98 3.8,-576.29 24.97,-422.55 38.18,-358.81"/>
+<polygon fill="black" stroke="black" points="41.58,-359.65 40.28,-349.13 34.74,-358.16 41.58,-359.65"/>
+</g>
+<!-- kiwisolver -->
+<g id="node8" class="node">
+<title>kiwisolver</title>
+<polygon fill="#b3e5e0" stroke="#4ecdc4" stroke-width="2" points="159.33,-346.99 92.67,-346.99 92.67,-342.99 88.67,-342.99 88.67,-338.99 92.67,-338.99 92.67,-318.99 88.67,-318.99 88.67,-314.99 92.67,-314.99 92.67,-310.99 159.33,-310.99 159.33,-346.99"/>
+<polyline fill="none" stroke="#4ecdc4" stroke-width="2" points="92.67,-342.99 96.67,-342.99 96.67,-338.99 92.67,-338.99"/>
+<polyline fill="none" stroke="#4ecdc4" stroke-width="2" points="92.67,-318.99 96.67,-318.99 96.67,-314.99 92.67,-314.99"/>
+<text text-anchor="middle" x="126" y="-325.39" font-family="Comic Sans MS" font-size="12.00">kiwisolver</text>
+</g>
+<!-- preview&#45;&gt;kiwisolver -->
+<g id="edge6" class="edge">
+<title>preview-&gt;kiwisolver</title>
+<path fill="none" stroke="black" d="M745.15,-699.8C736.52,-697.89 727.52,-696.17 719,-694.98 658.22,-686.57 211.14,-701.62 168,-657.98 87.43,-576.48 106.98,-422.64 119.49,-358.84"/>
+<polygon fill="black" stroke="black" points="122.9,-359.65 121.49,-349.15 116.04,-358.24 122.9,-359.65"/>
+</g>
+<!-- numpy -->
+<g id="node9" class="node">
+<title>numpy</title>
+<polygon fill="#b3e5e0" stroke="#4ecdc4" stroke-width="2" points="231,-346.99 177,-346.99 177,-342.99 173,-342.99 173,-338.99 177,-338.99 177,-318.99 173,-318.99 173,-314.99 177,-314.99 177,-310.99 231,-310.99 231,-346.99"/>
+<polyline fill="none" stroke="#4ecdc4" stroke-width="2" points="177,-342.99 181,-342.99 181,-338.99 177,-338.99"/>
+<polyline fill="none" stroke="#4ecdc4" stroke-width="2" points="177,-318.99 181,-318.99 181,-314.99 177,-314.99"/>
+<text text-anchor="middle" x="204" y="-325.39" font-family="Comic Sans MS" font-size="12.00">numpy</text>
+</g>
+<!-- preview&#45;&gt;numpy -->
+<g id="edge7" class="edge">
+<title>preview-&gt;numpy</title>
+<path fill="none" stroke="black" d="M745.14,-699.88C736.51,-697.97 727.52,-696.22 719,-694.98 666.17,-687.35 277.48,-696 240,-657.98 159.71,-576.55 182.75,-422.66 196.79,-358.85"/>
+<polygon fill="black" stroke="black" points="200.19,-359.68 199.02,-349.15 193.37,-358.11 200.19,-359.68"/>
+</g>
+<!-- packaging -->
+<g id="node10" class="node">
+<title>packaging</title>
+<polygon fill="#b3e5e0" stroke="#4ecdc4" stroke-width="2" points="314.66,-346.99 249.34,-346.99 249.34,-342.99 245.34,-342.99 245.34,-338.99 249.34,-338.99 249.34,-318.99 245.34,-318.99 245.34,-314.99 249.34,-314.99 249.34,-310.99 314.66,-310.99 314.66,-346.99"/>
+<polyline fill="none" stroke="#4ecdc4" stroke-width="2" points="249.34,-342.99 253.34,-342.99 253.34,-338.99 249.34,-338.99"/>
+<polyline fill="none" stroke="#4ecdc4" stroke-width="2" points="249.34,-318.99 253.34,-318.99 253.34,-314.99 249.34,-314.99"/>
+<text text-anchor="middle" x="282" y="-325.39" font-family="Comic Sans MS" font-size="12.00">packaging</text>
+</g>
+<!-- preview&#45;&gt;packaging -->
+<g id="edge8" class="edge">
+<title>preview-&gt;packaging</title>
+<path fill="none" stroke="black" d="M745.13,-699.92C736.5,-698 727.51,-696.24 719,-694.98 675.39,-688.55 354.21,-690.08 324,-657.98 245.63,-574.73 263.78,-422.5 275.7,-359"/>
+<polygon fill="black" stroke="black" points="279.1,-359.85 277.61,-349.36 272.24,-358.49 279.1,-359.85"/>
+</g>
+<!-- pillow -->
+<g id="node11" class="node">
+<title>pillow</title>
+<polygon fill="#b3e5e0" stroke="#4ecdc4" stroke-width="2" points="387,-346.99 333,-346.99 333,-342.99 329,-342.99 329,-338.99 333,-338.99 333,-318.99 329,-318.99 329,-314.99 333,-314.99 333,-310.99 387,-310.99 387,-346.99"/>
+<polyline fill="none" stroke="#4ecdc4" stroke-width="2" points="333,-342.99 337,-342.99 337,-338.99 333,-338.99"/>
+<polyline fill="none" stroke="#4ecdc4" stroke-width="2" points="333,-318.99 337,-318.99 337,-314.99 333,-314.99"/>
+<text text-anchor="middle" x="360" y="-325.39" font-family="Comic Sans MS" font-size="12.00">pillow</text>
+</g>
+<!-- preview&#45;&gt;pillow -->
+<g id="edge9" class="edge">
+<title>preview-&gt;pillow</title>
+<path fill="none" stroke="black" d="M745.11,-700.09C736.48,-698.16 727.5,-696.35 719,-694.98 647.66,-683.55 445.64,-710.48 396,-657.98 317.61,-575.09 339.4,-422.66 352.94,-359.06"/>
+<polygon fill="black" stroke="black" points="356.34,-359.91 355.1,-349.39 349.51,-358.39 356.34,-359.91"/>
+</g>
+<!-- pyparsing -->
+<g id="node12" class="node">
+<title>pyparsing</title>
+<polygon fill="#b3e5e0" stroke="#4ecdc4" stroke-width="2" points="468.66,-346.99 405.34,-346.99 405.34,-342.99 401.34,-342.99 401.34,-338.99 405.34,-338.99 405.34,-318.99 401.34,-318.99 401.34,-314.99 405.34,-314.99 405.34,-310.99 468.66,-310.99 468.66,-346.99"/>
+<polyline fill="none" stroke="#4ecdc4" stroke-width="2" points="405.34,-342.99 409.34,-342.99 409.34,-338.99 405.34,-338.99"/>
+<polyline fill="none" stroke="#4ecdc4" stroke-width="2" points="405.34,-318.99 409.34,-318.99 409.34,-314.99 405.34,-314.99"/>
+<text text-anchor="middle" x="437" y="-325.39" font-family="Comic Sans MS" font-size="12.00">pyparsing</text>
+</g>
+<!-- preview&#45;&gt;pyparsing -->
+<g id="edge10" class="edge">
+<title>preview-&gt;pyparsing</title>
+<path fill="none" stroke="black" d="M745.03,-700.55C736.41,-698.57 727.45,-696.63 719,-694.98 665.59,-684.61 514.88,-697.03 477,-657.98 397.26,-575.79 417.56,-422.33 430.37,-358.74"/>
+<polygon fill="black" stroke="black" points="433.76,-359.59 432.41,-349.09 426.91,-358.15 433.76,-359.59"/>
+</g>
+<!-- pythondateutil -->
+<g id="node13" class="node">
+<title>pythondateutil</title>
+<polygon fill="#b3e5e0" stroke="#4ecdc4" stroke-width="2" points="575.66,-346.99 486.34,-346.99 486.34,-342.99 482.34,-342.99 482.34,-338.99 486.34,-338.99 486.34,-318.99 482.34,-318.99 482.34,-314.99 486.34,-314.99 486.34,-310.99 575.66,-310.99 575.66,-346.99"/>
+<polyline fill="none" stroke="#4ecdc4" stroke-width="2" points="486.34,-342.99 490.34,-342.99 490.34,-338.99 486.34,-338.99"/>
+<polyline fill="none" stroke="#4ecdc4" stroke-width="2" points="486.34,-318.99 490.34,-318.99 490.34,-314.99 486.34,-314.99"/>
+<text text-anchor="middle" x="531" y="-325.39" font-family="Comic Sans MS" font-size="12.00">python-dateutil</text>
+</g>
+<!-- preview&#45;&gt;pythondateutil -->
+<g id="edge11" class="edge">
+<title>preview-&gt;pythondateutil</title>
+<path fill="none" stroke="black" d="M745.04,-700.6C685.18,-685.67 587.75,-661.01 585,-657.98 507.6,-573.01 517.95,-421.73 526.36,-358.75"/>
+<polygon fill="black" stroke="black" points="529.77,-359.61 527.72,-349.21 522.84,-358.62 529.77,-359.61"/>
+</g>
+<!-- final_output -->
+<g id="node15" class="node">
+<title>final_output</title>
+<path fill="#95e1d3" stroke="#00b894" stroke-width="3" d="M1444.92,-406.66C1444.92,-406.66 1204.66,-406.66 1204.66,-406.66 1198.66,-406.66 1190.81,-412.36 1188.95,-418.07 1188.95,-418.07 1114.71,-646.57 1114.71,-646.57 1112.85,-652.28 1109.15,-652.28 1107.29,-646.57 1107.29,-646.57 1033.05,-418.07 1033.05,-418.07 1031.19,-412.36 1023.34,-406.66 1017.34,-406.66 1017.34,-406.66 777.08,-406.66 777.08,-406.66 771.08,-406.66 769.93,-403.13 774.79,-399.6 774.79,-399.6 969.16,-258.38 969.16,-258.38 974.02,-254.85 977.02,-245.62 975.16,-239.92 975.16,-239.92 900.92,-11.41 900.92,-11.41 899.06,-5.71 902.06,-3.53 906.92,-7.05 906.92,-7.05 1101.29,-148.28 1101.29,-148.28 1106.15,-151.8 1115.85,-151.8 1120.71,-148.28 1120.71,-148.28 1315.08,-7.05 1315.08,-7.05 1319.94,-3.53 1322.94,-5.71 1321.08,-11.41 1321.08,-11.41 1246.84,-239.92 1246.84,-239.92 1244.98,-245.62 1247.98,-254.85 1252.84,-258.38 1252.84,-258.38 1447.21,-399.6 1447.21,-399.6 1452.07,-403.13 1450.92,-406.66 1444.92,-406.66"/>
+<text text-anchor="middle" x="1111" y="-382.99" font-family="Comic Sans MS" font-size="12.00">✨ Summary: Python plotting package</text>
+<text text-anchor="middle" x="1111" y="-368.59" font-family="Comic Sans MS" font-size="12.00">Location: C:Userszdima\nAppDataLocalPackagesP</text>
+<text text-anchor="middle" x="1111" y="-354.19" font-family="Comic Sans MS" font-size="12.00">ythonSoftwareFoundati</text>
+<text text-anchor="middle" x="1111" y="-339.79" font-family="Comic Sans MS" font-size="12.00">on.Python.3.13_qbz</text>
+<text text-anchor="middle" x="1111" y="-325.39" font-family="Comic Sans MS" font-size="12.00">5n2kfra8p0Lo</text>
+<text text-anchor="middle" x="1111" y="-310.99" font-family="Comic Sans MS" font-size="12.00">calCache</text>
+<text text-anchor="middle" x="1111" y="-296.59" font-family="Comic Sans MS" font-size="12.00">local-packa</text>
+<text text-anchor="middle" x="1111" y="-282.19" font-family="Comic Sans MS" font-size="12.00">gesPython313site-</text>
+<text text-anchor="middle" x="1111" y="-267.79" font-family="Comic Sans MS" font-size="12.00">packages</text>
+</g>
+<!-- contourpy&#45;&gt;final_output -->
+<g id="edge14" class="edge">
+<title>contourpy-&gt;final_output</title>
+<path fill="none" stroke="#00b894" stroke-width="2" d="M620.78,-347.96C604.96,-410.04 565.16,-607.15 676,-676.48 746.51,-720.59 918.79,-548.37 1024.16,-430.74"/>
+<polygon fill="#00b894" stroke="#00b894" stroke-width="2" points="1026.51,-433.36 1030.55,-423.56 1021.29,-428.7 1026.51,-433.36"/>
+</g>
+<!-- cycler&#45;&gt;final_output -->
+<g id="edge15" class="edge">
+<title>cycler-&gt;final_output</title>
+<path fill="none" stroke="#00b894" stroke-width="2" d="M730.89,-328.99C772.83,-328.99 814.77,-328.99 856.7,-328.99"/>
+<polygon fill="#00b894" stroke="#00b894" stroke-width="2" points="856.69,-332.49 866.69,-328.99 856.69,-325.49 856.69,-332.49"/>
+</g>
+<!-- fonttools&#45;&gt;final_output -->
+<g id="edge16" class="edge">
+<title>fonttools-&gt;final_output</title>
+<path fill="none" stroke="#00b894" stroke-width="2" d="M39.64,-347.97C23.39,-410.06 -17.75,-607.2 93,-676.48 123.14,-695.34 699.87,-689.4 733,-676.48 853.71,-629.43 959.2,-523.8 1027.84,-441.27"/>
+<polygon fill="#00b894" stroke="#00b894" stroke-width="2" points="1030.45,-443.61 1034.1,-433.66 1025.04,-439.16 1030.45,-443.61"/>
+</g>
+<!-- kiwisolver&#45;&gt;final_output -->
+<g id="edge17" class="edge">
+<title>kiwisolver-&gt;final_output</title>
+<path fill="none" stroke="#00b894" stroke-width="2" d="M120.84,-347.96C105.24,-410.03 66.12,-607.12 177,-676.48 203.19,-692.87 704.22,-687.7 733,-676.48 853.71,-629.43 959.2,-523.8 1027.84,-441.27"/>
+<polygon fill="#00b894" stroke="#00b894" stroke-width="2" points="1030.45,-443.61 1034.1,-433.66 1025.04,-439.16 1030.45,-443.61"/>
+</g>
+<!-- numpy&#45;&gt;final_output -->
+<g id="edge18" class="edge">
+<title>numpy-&gt;final_output</title>
+<path fill="none" stroke="#00b894" stroke-width="2" d="M198.44,-347.97C181.54,-410.09 138.38,-607.28 249,-676.48 294.59,-705.01 682.89,-696.02 733,-676.48 853.71,-629.43 959.2,-523.8 1027.84,-441.27"/>
+<polygon fill="#00b894" stroke="#00b894" stroke-width="2" points="1030.45,-443.61 1034.1,-433.66 1025.04,-439.16 1030.45,-443.61"/>
+</g>
+<!-- packaging&#45;&gt;final_output -->
+<g id="edge19" class="edge">
+<title>packaging-&gt;final_output</title>
+<path fill="none" stroke="#00b894" stroke-width="2" d="M276.84,-347.96C261.24,-410.03 222.12,-607.12 333,-676.48 370.68,-700.06 691.59,-692.63 733,-676.48 853.71,-629.43 959.2,-523.8 1027.84,-441.27"/>
+<polygon fill="#00b894" stroke="#00b894" stroke-width="2" points="1030.45,-443.61 1034.1,-433.66 1025.04,-439.16 1030.45,-443.61"/>
+</g>
+<!-- pillow&#45;&gt;final_output -->
+<g id="edge20" class="edge">
+<title>pillow-&gt;final_output</title>
+<path fill="none" stroke="#00b894" stroke-width="2" d="M354.44,-347.97C337.54,-410.09 294.38,-607.28 405,-676.48 435.9,-695.81 699.04,-689.72 733,-676.48 853.71,-629.43 959.2,-523.8 1027.84,-441.27"/>
+<polygon fill="#00b894" stroke="#00b894" stroke-width="2" points="1030.45,-443.61 1034.1,-433.66 1025.04,-439.16 1030.45,-443.61"/>
+</g>
+<!-- pyparsing&#45;&gt;final_output -->
+<g id="edge21" class="edge">
+<title>pyparsing-&gt;final_output</title>
+<path fill="none" stroke="#00b894" stroke-width="2" d="M431.71,-347.96C415.68,-410.05 375.21,-607.18 486,-676.48 509.27,-691.04 707.43,-686.45 733,-676.48 853.71,-629.43 959.2,-523.8 1027.84,-441.27"/>
+<polygon fill="#00b894" stroke="#00b894" stroke-width="2" points="1030.45,-443.61 1034.1,-433.66 1025.04,-439.16 1030.45,-443.61"/>
+</g>
+<!-- pythondateutil&#45;&gt;final_output -->
+<g id="edge22" class="edge">
+<title>pythondateutil-&gt;final_output</title>
+<path fill="none" stroke="#00b894" stroke-width="2" d="M526.64,-347.93C513.62,-409.91 482.5,-606.74 594,-676.48 620.19,-692.87 704.22,-687.7 733,-676.48 853.71,-629.43 959.2,-523.8 1027.84,-441.27"/>
+<polygon fill="#00b894" stroke="#00b894" stroke-width="2" points="1030.45,-443.61 1034.1,-433.66 1025.04,-439.16 1030.45,-443.61"/>
+</g>
+<!-- user_input -->
+<g id="node14" class="node">
+<title>user_input</title>
+<path fill="#ffe66d" stroke="#ffb300" stroke-width="3" d="M992.49,-1113.72C992.49,-1113.72 831.9,-1133.08 831.9,-1133.08 825.95,-1133.8 814.05,-1133.8 808.1,-1133.08 808.1,-1133.08 647.51,-1113.72 647.51,-1113.72 641.56,-1113.01 635.64,-1106.3 635.67,-1100.3 635.67,-1100.3 635.72,-1088.31 635.72,-1088.31 635.75,-1082.32 641.78,-1076.33 647.77,-1076.33 647.77,-1076.33 992.23,-1076.33 992.23,-1076.33 998.22,-1076.33 1004.25,-1082.32 1004.28,-1088.31 1004.28,-1088.31 1004.33,-1100.3 1004.33,-1100.3 1004.36,-1106.3 998.44,-1113.01 992.49,-1113.72"/>
+<text text-anchor="middle" x="820" y="-1105.95" font-family="Comic Sans MS" font-size="12.00">👤 John D. Hunter, Michael Droettboom</text>
+<text text-anchor="middle" x="820" y="-1091.55" font-family="Comic Sans MS" font-size="12.00">'Create matplotlib'</text>
+</g>
+<!-- user_input&#45;&gt;ai_think -->
+<g id="edge12" class="edge">
+<title>user_input-&gt;ai_think</title>
+<path fill="none" stroke="#ff6b6b" stroke-width="2" d="M820,-1074.95C820,-1056.66 820,-1032.26 820,-1013.1"/>
+<polygon fill="#ff6b6b" stroke="#ff6b6b" stroke-width="2" points="823.5,-1013.26 820,-1003.26 816.5,-1013.26 823.5,-1013.26"/>
+<text text-anchor="middle" x="838.88" y="-1043.18" font-family="Comic Sans MS" font-size="10.00">Designed</text>
+</g>
+<!-- final_output&#45;&gt;ai_think -->
+<g id="edge23" class="edge">
+<title>final_output-&gt;ai_think</title>
+<path fill="none" stroke="#a0a0a0" stroke-dasharray="5,2" d="M1148.8,-546.22C1155.01,-646.98 1144.78,-763.91 1086,-852.58 1045.54,-913.62 967.35,-946.34 906.17,-963.33"/>
+<polygon fill="#a0a0a0" stroke="#a0a0a0" points="905.57,-959.87 896.81,-965.84 907.37,-966.63 905.57,-959.87"/>
+<text text-anchor="middle" x="1155.78" y="-812.78" font-family="Comic Sans MS" font-size="10.00">Documentation</text>
+</g>
+<!-- magic1 -->
+<g id="node16" class="node">
+<title>magic1</title>
+<text text-anchor="middle" x="327" y="-975.38" font-family="Comic Sans MS" font-size="20.00" fill="#ffd93d">✨</text>
+</g>
+<!-- magic1&#45;&gt;ai_generate -->
+<!-- magic2 -->
+<g id="node17" class="node">
+<title>magic2</title>
+<text text-anchor="middle" x="399" y="-975.38" font-family="Comic Sans MS" font-size="20.00" fill="#6bcf7f">🚀</text>
+</g>
+<!-- magic2&#45;&gt;ai_generate -->
+<!-- magic3 -->
+<g id="node18" class="node">
+<title>magic3</title>
+<text text-anchor="middle" x="683" y="-706.98" font-family="Comic Sans MS" font-size="20.00" fill="#4d96ff">💫</text>
+</g>
+<!-- magic3&#45;&gt;preview -->
+</g>
+</svg>
