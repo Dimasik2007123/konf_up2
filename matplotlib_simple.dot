@@ -1,0 +1,30 @@
+
+digraph matplotlib {
+    rankdir=TB;
+    node [shape=box, style=filled, fillcolor=lightblue];
+    
+    "matplotlib\nv3.10.7" [fillcolor=orange];
+    
+    // Зависимости
+    {
+        rank=same;
+    "contourpy";
+    "cycler";
+    "fonttools";
+    "kiwisolver";
+    "numpy";
+    "packaging";
+    "pillow";
+    "pyparsing";
+    "python-dateutil";
+    }
+    "matplotlib\nv3.10.7" -> "contourpy";
+    "matplotlib\nv3.10.7" -> "cycler";
+    "matplotlib\nv3.10.7" -> "fonttools";
+    "matplotlib\nv3.10.7" -> "kiwisolver";
+    "matplotlib\nv3.10.7" -> "numpy";
+    "matplotlib\nv3.10.7" -> "packaging";
+    "matplotlib\nv3.10.7" -> "pillow";
+    "matplotlib\nv3.10.7" -> "pyparsing";
+    "matplotlib\nv3.10.7" -> "python-dateutil";
+}
