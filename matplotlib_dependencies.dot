@@ -1,0 +1,110 @@
+
+digraph matplotlib_Dependencies {
+    rankdir=TB;
+    bgcolor="transparent";
+    node [fontname="Arial", fontsize=12, shape=box, style="rounded,filled"];
+    edge [fontname="Arial", fontsize=10];
+    
+    // Стили для различных типов узлов
+    node [fillcolor="#E3F2FD", color="#1976D2", penwidth=2];
+    edge [color="#424242", penwidth=1.5];
+    
+    // Основной пакет
+    matplotlib [label=<<B>matplotlib</B><BR/><FONT POINT-SIZE="10">v3.10.7</FONT>>,
+                  fillcolor="#FFEBEE", color="#C62828", penwidth=3,
+                  shape=ellipse, style="filled"];
+    
+    // Заголовок и метаданные
+    subgraph cluster_info {
+        style="filled,rounded";
+        color="#E3F2FD";
+        fillcolor="#F5F5F5";
+        penwidth=2;
+        label=<<B>Package Information</B>>;
+        fontcolor="#1976D2";
+        fontsize=14;
+        
+        node [fillcolor="#FFFFFF", color="#757575", shape=note, style="filled"];
+        
+        info_summary [label="Python plotting package"];
+        info_author [label="Author: John D. Hunter, Michael Droettboom"];
+        info_license [label="License: License agreement for matplotlib versions 1.3.0 and later"];
+        info_homepage [label="Home-page: https://matplotlib.org"];
+        
+        matplotlib -> info_summary [style=invis];
+        info_summary -> info_author [style=invis];
+        info_author -> info_license [style=invis];
+        info_license -> info_homepage [style=invis];
+    }
+    
+    // Зависимости (требуемые пакеты)
+    subgraph cluster_requires {
+        style="filled,rounded";
+        color="#E8F5E8";
+        fillcolor="#F1F8E9";
+        penwidth=2;
+        label=<<B>Dependencies (9)</B>>;
+        fontcolor="#388E3C";
+        fontsize=14;
+        
+        node [fillcolor="#C8E6C9", color="#388E3C"];
+        
+        requires_contourpy [label="contourpy"];
+        requires_cycler [label="cycler"];
+        requires_fonttools [label="fonttools"];
+        requires_kiwisolver [label="kiwisolver"];
+        requires_numpy [label="numpy"];
+        requires_packaging [label="packaging"];
+        requires_pillow [label="pillow"];
+        requires_pyparsing [label="pyparsing"];
+        requires_python_dateutil [label="python-dateutil"];
+    }
+    
+    // Пакеты, которые зависят от этого (required_by)
+    subgraph cluster_required_by {
+        style="filled,rounded";
+        color="#FFF3E0";
+        fillcolor="#FFF8E1";
+        penwidth=2;
+        label=<<B>Dependent Packages (0)</B>>;
+        fontcolor="#F57C00";
+        fontsize=14;
+        
+        node [fillcolor="#FFE0B2", color="#F57C00"];
+        
+        
+    }
+    
+    // Связи
+    matplotlib -> requires_contourpy [label="depends on", color="#388E3C"];
+    matplotlib -> requires_cycler [label="depends on", color="#388E3C"];
+    matplotlib -> requires_fonttools [label="depends on", color="#388E3C"];
+    matplotlib -> requires_kiwisolver [label="depends on", color="#388E3C"];
+    matplotlib -> requires_numpy [label="depends on", color="#388E3C"];
+    matplotlib -> requires_packaging [label="depends on", color="#388E3C"];
+    matplotlib -> requires_pillow [label="depends on", color="#388E3C"];
+    matplotlib -> requires_pyparsing [label="depends on", color="#388E3C"];
+    matplotlib -> requires_python_dateutil [label="depends on", color="#388E3C"];
+    
+    
+    // Легенда
+    subgraph cluster_legend {
+        style="filled,rounded";
+        color="#E1BEE7";
+        fillcolor="#F3E5F5";
+        penwidth=2;
+        label=<<B>Legend</B>>;
+        fontcolor="#7B1FA2";
+        fontsize=12;
+        
+        node [fillcolor="#FFFFFF", color="#7B1FA2", shape=plaintext, style="filled"];
+        
+        legend_main [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="5">
+            <TR><TD BGCOLOR="#FFEBEE">●</TD><TD>Main Package</TD></TR>
+            <TR><TD BGCOLOR="#C8E6C9">●</TD><TD>Dependencies</TD></TR>
+            <TR><TD BGCOLOR="#FFE0B2">●</TD><TD>Dependent Packages</TD></TR>
+            <TR><TD>→</TD><TD>Depends on</TD></TR>
+            <TR><TD>←</TD><TD>Required by</TD></TR>
+        </TABLE>>];
+    }
+}
