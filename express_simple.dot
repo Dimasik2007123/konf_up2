@@ -1,0 +1,66 @@
+
+digraph express {
+    rankdir=TB;
+    node [shape=box, style=filled, fillcolor=lightblue];
+    
+    "express\nv5.1.0" [fillcolor=orange];
+    
+    // Зависимости
+    {
+        rank=same;
+    "qs";
+    "etag";
+    "once";
+    "send";
+    "vary";
+    "debug";
+    "fresh";
+    "cookie";
+    "router";
+    "accepts";
+    "type-is";
+    "parseurl";
+    "statuses";
+    "encodeurl";
+    "mime-types";
+    "proxy-addr";
+    "body-parser";
+    "escape-html";
+    "http-errors";
+    "on-finished";
+    "content-type";
+    "finalhandler";
+    "range-parser";
+    "serve-static";
+    "cookie-signature";
+    "merge-descriptors";
+    "content-disposition";
+    }
+    "express\nv5.1.0" -> "qs";
+    "express\nv5.1.0" -> "etag";
+    "express\nv5.1.0" -> "once";
+    "express\nv5.1.0" -> "send";
+    "express\nv5.1.0" -> "vary";
+    "express\nv5.1.0" -> "debug";
+    "express\nv5.1.0" -> "fresh";
+    "express\nv5.1.0" -> "cookie";
+    "express\nv5.1.0" -> "router";
+    "express\nv5.1.0" -> "accepts";
+    "express\nv5.1.0" -> "type-is";
+    "express\nv5.1.0" -> "parseurl";
+    "express\nv5.1.0" -> "statuses";
+    "express\nv5.1.0" -> "encodeurl";
+    "express\nv5.1.0" -> "mime-types";
+    "express\nv5.1.0" -> "proxy-addr";
+    "express\nv5.1.0" -> "body-parser";
+    "express\nv5.1.0" -> "escape-html";
+    "express\nv5.1.0" -> "http-errors";
+    "express\nv5.1.0" -> "on-finished";
+    "express\nv5.1.0" -> "content-type";
+    "express\nv5.1.0" -> "finalhandler";
+    "express\nv5.1.0" -> "range-parser";
+    "express\nv5.1.0" -> "serve-static";
+    "express\nv5.1.0" -> "cookie-signature";
+    "express\nv5.1.0" -> "merge-descriptors";
+    "express\nv5.1.0" -> "content-disposition";
+}

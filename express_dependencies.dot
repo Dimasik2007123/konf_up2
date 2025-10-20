@@ -1,0 +1,146 @@
+
+digraph express_Dependencies {
+    rankdir=TB;
+    bgcolor="transparent";
+    node [fontname="Arial", fontsize=12, shape=box, style="rounded,filled"];
+    edge [fontname="Arial", fontsize=10];
+    
+    // Стили для различных типов узлов
+    node [fillcolor="#E3F2FD", color="#1976D2", penwidth=2];
+    edge [color="#424242", penwidth=1.5];
+    
+    // Основной пакет
+    express [label=<<B>express</B><BR/><FONT POINT-SIZE="10">v5.1.0</FONT>>,
+                  fillcolor="#FFEBEE", color="#C62828", penwidth=3,
+                  shape=ellipse, style="filled"];
+    
+    // Заголовок и метаданные
+    subgraph cluster_info {
+        style="filled,rounded";
+        color="#E3F2FD";
+        fillcolor="#F5F5F5";
+        penwidth=2;
+        label=<<B>Package Information</B>>;
+        fontcolor="#1976D2";
+        fontsize=14;
+        
+        node [fillcolor="#FFFFFF", color="#757575", shape=note, style="filled"];
+        
+        info_description [label="Fast, unopinionated, minimalist web framework"];
+        info_author [label="Author: TJ Holowaychuk <tj@vision-media.ca>"];
+        info_license [label="License: MIT"];
+        info_homepage [label="Homepage: https://expressjs.com/"];
+        
+        express -> info_description [style=invis];
+        info_description -> info_author [style=invis];
+        info_author -> info_license [style=invis];
+        info_license -> info_homepage [style=invis];
+    }
+    
+    // Зависимости (требуемые пакеты)
+    subgraph cluster_dependencies {
+        style="filled,rounded";
+        color="#E8F5E8";
+        fillcolor="#F1F8E9";
+        penwidth=2;
+        label=<<B>Dependencies (27)</B>>;
+        fontcolor="#388E3C";
+        fontsize=14;
+        
+        node [fillcolor="#C8E6C9", color="#388E3C"];
+        
+        dependencies_qs [label="qs"];
+        dependencies_etag [label="etag"];
+        dependencies_once [label="once"];
+        dependencies_send [label="send"];
+        dependencies_vary [label="vary"];
+        dependencies_debug [label="debug"];
+        dependencies_fresh [label="fresh"];
+        dependencies_cookie [label="cookie"];
+        dependencies_router [label="router"];
+        dependencies_accepts [label="accepts"];
+        dependencies_type_is [label="type-is"];
+        dependencies_parseurl [label="parseurl"];
+        dependencies_statuses [label="statuses"];
+        dependencies_encodeurl [label="encodeurl"];
+        dependencies_mime_types [label="mime-types"];
+        dependencies_proxy_addr [label="proxy-addr"];
+        dependencies_body_parser [label="body-parser"];
+        dependencies_escape_html [label="escape-html"];
+        dependencies_http_errors [label="http-errors"];
+        dependencies_on_finished [label="on-finished"];
+        dependencies_content_type [label="content-type"];
+        dependencies_finalhandler [label="finalhandler"];
+        dependencies_range_parser [label="range-parser"];
+        dependencies_serve_static [label="serve-static"];
+        dependencies_cookie_signature [label="cookie-signature"];
+        dependencies_merge_descriptors [label="merge-descriptors"];
+        dependencies_content_disposition [label="content-disposition"];
+    }
+    
+    // Пакеты, которые зависят от этого (dependents)
+    subgraph cluster_dependents {
+        style="filled,rounded";
+        color="#FFF3E0";
+        fillcolor="#FFF8E1";
+        penwidth=2;
+        label=<<B>Dependent Packages (0)</B>>;
+        fontcolor="#F57C00";
+        fontsize=14;
+        
+        node [fillcolor="#FFE0B2", color="#F57C00"];
+        
+        
+    }
+    
+    // Связи
+    express -> dependencies_qs [label="depends on", color="#388E3C"];
+    express -> dependencies_etag [label="depends on", color="#388E3C"];
+    express -> dependencies_once [label="depends on", color="#388E3C"];
+    express -> dependencies_send [label="depends on", color="#388E3C"];
+    express -> dependencies_vary [label="depends on", color="#388E3C"];
+    express -> dependencies_debug [label="depends on", color="#388E3C"];
+    express -> dependencies_fresh [label="depends on", color="#388E3C"];
+    express -> dependencies_cookie [label="depends on", color="#388E3C"];
+    express -> dependencies_router [label="depends on", color="#388E3C"];
+    express -> dependencies_accepts [label="depends on", color="#388E3C"];
+    express -> dependencies_type_is [label="depends on", color="#388E3C"];
+    express -> dependencies_parseurl [label="depends on", color="#388E3C"];
+    express -> dependencies_statuses [label="depends on", color="#388E3C"];
+    express -> dependencies_encodeurl [label="depends on", color="#388E3C"];
+    express -> dependencies_mime_types [label="depends on", color="#388E3C"];
+    express -> dependencies_proxy_addr [label="depends on", color="#388E3C"];
+    express -> dependencies_body_parser [label="depends on", color="#388E3C"];
+    express -> dependencies_escape_html [label="depends on", color="#388E3C"];
+    express -> dependencies_http_errors [label="depends on", color="#388E3C"];
+    express -> dependencies_on_finished [label="depends on", color="#388E3C"];
+    express -> dependencies_content_type [label="depends on", color="#388E3C"];
+    express -> dependencies_finalhandler [label="depends on", color="#388E3C"];
+    express -> dependencies_range_parser [label="depends on", color="#388E3C"];
+    express -> dependencies_serve_static [label="depends on", color="#388E3C"];
+    express -> dependencies_cookie_signature [label="depends on", color="#388E3C"];
+    express -> dependencies_merge_descriptors [label="depends on", color="#388E3C"];
+    express -> dependencies_content_disposition [label="depends on", color="#388E3C"];
+    
+    
+    // Легенда
+    subgraph cluster_legend {
+        style="filled,rounded";
+        color="#E1BEE7";
+        fillcolor="#F3E5F5";
+        penwidth=2;
+        label=<<B>Legend</B>>;
+        fontcolor="#7B1FA2";
+        fontsize=12;
+        
+        node [fillcolor="#FFFFFF", color="#7B1FA2", shape=plaintext, style="filled"];
+        
+        legend_main [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="5">
+            <TR><TD BGCOLOR="#FFEBEE">●</TD><TD>Main Package</TD></TR>
+            <TR><TD BGCOLOR="#C8E6C9">●</TD><TD>Dependencies</TD></TR>
+            <TR><TD BGCOLOR="#FFE0B2">●</TD><TD>Dependent Packages</TD></TR>
+            <TR><TD>→</TD><TD>Depends on</TD></TR>
+            <TR><TD>←</TD><TD>Required by</TD></TR>
+        </TABLE>>];
+    }
+}
